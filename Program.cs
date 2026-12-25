@@ -66,6 +66,23 @@ internal class Program
         }
         #endregion
 
+        #region Requirement 4
+        // 4. Display Member Information After successfully entering all member information: Display
+        // the member details in a well-formatted output. Expected outputs :
+        {
+            Console.WriteLine();
+            Console.WriteLine("========== MEMBER CARD ==========");
+            Console.WriteLine($"ID               : {member.Id}");
+            Console.WriteLine($"Name             : {member.Name}");
+            Console.WriteLine($"Age              : {member.Age}");
+            Console.WriteLine($"Gender           : {member.Gender}");
+            Console.WriteLine($"Membership Type  : {member.MembershipType}");
+            Console.WriteLine($"Membership Price : {member.MembershipPrice:N0}");
+            Console.WriteLine("=================================");
+        }
+        #endregion
+    }
+
     #region Requirement 3 - the validation the sheet asks for, one method per input
     private static int ReadId()
     {
