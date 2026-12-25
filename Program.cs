@@ -45,6 +45,24 @@ internal class Program
             member.MembershipType = ReadMembershipType();
         }
         #endregion
+        #region Requirement 3
+        // 3. Input Validation Member ID The entered ID must: Be a valid integer. Be greater than 0.
+        // If the entered value is invalid, ask the user to enter it again. Member Name The entered
+        // name must: Not null If the entered value is invalid, ask the user to enter it again.
+        // Member Age The entered age must: Be a valid integer. Be between 16 and 50. If the entered
+        // value is invalid, ask the user to enter it again. Member Gender Display the following
+        // menu: Choose Gender: 1. Male 2. Female The application should: Accept only valid choices.
+        // Membership Type Display the following menu: Choose Membership Type: 1. Standard 2.
+        // Premium The application should: Accept only valid choices. Store the selected membership
+        // type. Calculate the membership price automatically. Membership prices: Membership Type
+        // Price Standard 500 Premium 700 Note: The user should not enter the membership price
+        // manually.
+        {
+            // every value above was read through the validating methods below, so nothing
+            // invalid can reach the Member object; the price is calculated, never typed
+            member.MembershipPrice = Member.PriceOf(member.MembershipType);
+        }
+        #endregion
 
 
 }
