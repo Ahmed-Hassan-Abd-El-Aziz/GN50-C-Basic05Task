@@ -79,6 +79,75 @@ internal class Program
         }
         #endregion
     }
+    #region Requirement 3 - the validation the sheet asks for, one method per input
+    private static int ReadId()
+    {
+        while (true)
+        {
+            Console.Write("Member ID: ");
+            if (int.TryParse(Console.ReadLine(), out int id) && id > 0)
+                return id;
+            Console.WriteLine("Invalid ID. It must be a whole number greater than 0.");
+        }
+    }
+
+    private static string ReadName()
+    {
+        while (true)
+        {
+            Console.Write("Member Name: ");
+            string? name = Console.ReadLine();
+            if (!string.IsNullOrWhiteSpace(name))
+                return name.Trim();
+            Console.WriteLine("Invalid name. It cannot be empty.");
+        }
+    }
+
+    private static int ReadAge()
+    {
+        while (true)
+        {
+            Console.Write("Member Age: ");
+            if (int.TryParse(Console.ReadLine(), out int age) && age >= 16 && age <= 50)
+                return age;
+            Console.WriteLine("Invalid age. It must be a whole number between 16 and 50.");
+        }
+    }
+
+    private static Gender ReadGender()
+    {
+        while (true)
+        {
+            Console.WriteLine("Choose Gender:");
+            Console.WriteLine("1. Male");
+            Console.WriteLine("2. Female");
+            Console.Write("> ");
+            switch (Console.ReadLine()?.Trim())
+            {
+                case "1": return Gender.Male;
+                case "2": return Gender.Female;
+                default: Console.WriteLine("Invalid choice."); break;
+            }
+        }
+    }
+
+    private static MembershipType ReadMembershipType()
+    {
+        while (true)
+        {
+            Console.WriteLine("Choose Membership Type:");
+            Console.WriteLine("1. Standard (500)");
+            Console.WriteLine("2. Premium (700)");
+            Console.Write("> ");
+            switch (Console.ReadLine()?.Trim())
+            {
+                case "1": return MembershipType.Standard;
+                case "2": return MembershipType.Premium;
+                default: Console.WriteLine("Invalid choice."); break;
+            }
+        }
+    }
+    #endregion
 
 
 }
