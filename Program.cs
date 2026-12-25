@@ -34,4 +34,17 @@ internal class Program
         Console.WriteLine("Gym Management System - new member registration");
         var member = new Member();
 
+        #region Requirement 2
+        // 2. Read Member Information The application should ask the user to enter the following
+        // information: Member ID Member Name Member Age Member Gender Membership Type The
+        // application must validate each input before moving to the next one.
+        {
+            member.Id = ReadId();
+            member.Name = ReadName();
+            member.Age = ReadAge();
+            member.Gender = ReadGender();
+            member.MembershipType = ReadMembershipType();
+        }
+        #endregion
+
 }
