@@ -1,5 +1,13 @@
 # GN50-C#Basic05Task
 
+## Source
+
+Session 05 task document (course Drive)
+
+## What this assignment covers
+
+Registers one gym member: validated ID, name, age between 16 and 50, a gender menu and a membership-type menu. The membership price is calculated from the type and never typed by the user.
+
 **The answers are on the `Assignment` branch.** `main` holds the project scaffolding only;
 the pull request from `Assignment` into `Dev` is where the review happens.
 
